@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nosotros | UT del Mayab</title>
+
+    <!-- Bootstrap 4.5.2 -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- Fuente Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F2F5F9;
+            color: #263445;
+            margin: 0;
+        }
+
+        /* MENÚ DE NAVEGACIÓN */
+        .navbar-ut {
+            background-color: #003B71;
+            padding: 12px 25px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+        }
+
+        .navbar-ut img {
+            max-height: 75px;
+            width: auto;
+        }
+
+        .navbar-ut .nav-link {
+            color: #FFFFFF;
+            font-size: 14px;
+            font-weight: 500;
+            margin-left: 12px;
+            transition: 0.3s;
+        }
+
+        .navbar-ut .nav-link:hover,
+        .navbar-ut .nav-link.active {
+            color: #D5E9FF;
+        }
+
+        /* PRESENTACIÓN */
+        .portada-nosotros {
+            background: linear-gradient(135deg, #003B71, #075A9C);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 75px 20px;
+            border-radius: 0 0 25px 25px;
+        }
+
+        .portada-nosotros h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .portada-nosotros p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 15px;
+            line-height: 1.8;
+            color: #EAF3FC;
+        }
+
+        /* SECCIONES */
+        .seccion {
+            padding: 55px 0;
+        }
+
+        .titulo-seccion {
+            color: #003B71;
+            font-size: 27px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 18px;
+        }
+
+        .descripcion-seccion {
+            color: #64748B;
+            font-size: 14px;
+            line-height: 1.8;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 35px;
+        }
+
+        /* QUIÉNES SOMOS */
+        .contenido-nosotros {
+            background-color: #FFFFFF;
+            border-radius: 15px;
+            padding: 35px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+        }
+
+        .contenido-nosotros h3 {
+            color: #003B71;
+            font-size: 21px;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .contenido-nosotros p {
+            color: #64748B;
+            font-size: 14px;
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        /* TARJETAS */
+        .tarjeta-institucional {
+            background-color: #FFFFFF;
+            border: none;
+            border-radius: 15px;
+            padding: 30px 25px;
+            height: 100%;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .tarjeta-institucional:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+
+        .icono-tarjeta {
+            width: 65px;
+            height: 65px;
+            background-color: #E5EFF9;
+            color: #003B71;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 27px;
+            font-weight: 700;
+        }
+
+        .tarjeta-institucional h3 {
+            color: #003B71;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .tarjeta-institucional p {
+            color: #64748B;
+            font-size: 13px;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        /* COMPROMISO */
+        .compromiso {
+            background-color: #FFFFFF;
+            padding: 45px 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+        }
+
+        .compromiso h2 {
+            color: #003B71;
+            font-size: 25px;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .compromiso p {
+            color: #64748B;
+            font-size: 14px;
+            line-height: 1.9;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .btn-ut {
+            display: inline-block;
+            background-color: #003B71;
+            color: #FFFFFF;
+            border: 1px solid #003B71;
+            padding: 11px 22px;
+            border-radius: 7px;
+            font-size: 13px;
+            font-weight: 500;
+            text-decoration: none;
+            margin-top: 25px;
+            transition: 0.3s;
+        }
+
+        .btn-ut:hover {
+            background-color: #00284D;
+            color: #FFFFFF;
+            text-decoration: none;
+        }
+
+        /* PIE DE PÁGINA */
+        .footer-ut {
+            background-color: #003B71;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 22px 15px;
+            margin-top: 60px;
+            font-size: 13px;
+        }
+
+        /* DISEÑO RESPONSIVE */
+        @media (max-width: 768px) {
+            .portada-nosotros {
+                padding: 55px 18px;
+            }
+
+            .portada-nosotros h1 {
+                font-size: 27px;
+            }
+
+            .titulo-seccion {
+                font-size: 23px;
+            }
+
+            .contenido-nosotros {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <nav class="navbar navbar-expand-md navbar-dark navbar-ut">
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="Index.html">
+                    <img src="LOGO UT.png" alt="Logo UT del Mayab">
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-toggle="collapse" data-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Mostrar menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="Index.html">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="Cursos.html">Cursos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="Nosotros.html">Nosotros</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="Contacto.php">Contacto</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="Alumnos.php">Alumnos</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- PORTADA -->
+    <section class="portada-nosotros">
+        <div class="container">
+
+            <h1>Conoce la UT del Mayab</h1>
+
+            <p>
+                Somos una institución educativa comprometida con la formación
+                de profesionales preparados para enfrentar los retos del mundo
+                actual, mediante el conocimiento, la innovación y el desarrollo
+                de habilidades.
+            </p>
+
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- QUIÉNES SOMOS -->
+        <section class="seccion">
+
+            <h2 class="titulo-seccion">¿Quiénes somos?</h2>
+
+            <p class="descripcion-seccion">
+                Conoce nuestra identidad y el propósito que nos impulsa
+                a contribuir al desarrollo de nuestra comunidad.
+            </p>
+
+            <div class="contenido-nosotros">
+
+                <h3>Universidad Tecnológica del Mayab</h3>
+
+                <p>
+                    La Universidad Tecnológica del Mayab, ubicada en Peto,
+                    Yucatán, es una institución de educación superior que
+                    busca ofrecer oportunidades de formación académica y
+                    profesional a los jóvenes de la región.
+                </p>
+
+                <p>
+                    A través de sus programas educativos, promueve el
+                    aprendizaje, la preparación práctica y el desarrollo
+                    de competencias que permiten a sus estudiantes crecer
+                    personal y profesionalmente.
+                </p>
+
+                <p>
+                    Nuestro propósito es contribuir a la formación de
+                    personas capaces de aportar conocimientos, ideas y
+                    soluciones que favorezcan el progreso de la sociedad.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- MISIÓN, VISIÓN Y VALORES -->
+        <section class="seccion pt-0">
+
+            <h2 class="titulo-seccion">Nuestra identidad institucional</h2>
+
+            <p class="descripcion-seccion">
+                Los principios que orientan nuestro trabajo y nuestra
+                manera de contribuir a la educación.
+            </p>
+
+            <div class="row">
+
+                <!-- MISIÓN -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <article class="tarjeta-institucional">
+
+                        <div class="icono-tarjeta">M</div>
+
+                        <h3>Misión</h3>
+
+                        <p>
+                            Contribuir a la formación integral de
+                            profesionales mediante una educación de calidad,
+                            que fortalezca sus conocimientos, habilidades
+                            y valores para responder a las necesidades
+                            de su entorno.
+                        </p>
+
+                    </article>
+                </div>
+
+                <!-- VISIÓN -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <article class="tarjeta-institucional">
+
+                        <div class="icono-tarjeta">V</div>
+
+                        <h3>Visión</h3>
+
+                        <p>
+                            Ser una institución reconocida por su calidad
+                            educativa, innovación y compromiso con el
+                            desarrollo profesional, social y tecnológico
+                            de la región.
+                        </p>
+
+                    </article>
+                </div>
+
+                <!-- VALORES -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <article class="tarjeta-institucional">
+
+                        <div class="icono-tarjeta">+</div>
+
+                        <h3>Valores</h3>
+
+                        <p>
+                            Promovemos el respeto, la responsabilidad,
+                            la honestidad, el compromiso, la solidaridad
+                            y el trabajo en equipo como parte de la
+                            formación de nuestros estudiantes.
+                        </p>
+
+                    </article>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- COMPROMISO -->
+        <section class="seccion pt-0">
+
+            <div class="compromiso">
+
+                <h2>Formando profesionales para el futuro</h2>
+
+                <p>
+                    Creemos que la educación es una herramienta fundamental
+                    para transformar vidas y construir mejores oportunidades.
+                    Por eso, impulsamos el aprendizaje y el desarrollo de
+                    nuestros estudiantes para que puedan alcanzar sus metas
+                    y contribuir positivamente a la sociedad.
+                </p>
+
+                <a href="Cursos.html" class="btn-ut">
+                    Conoce nuestros cursos
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer-ut">
+        <p class="m-0">
+            &copy; 2026 UT Mayab. Todos los derechos reservados.
+        </p>
+    </footer>
+
+    <!-- SCRIPTS BOOTSTRAP -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>

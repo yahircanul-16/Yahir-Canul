@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Universidad Tecnológica del Mayab</title>
+
+    <!-- Bootstrap 4.5.2 -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- Tipografía Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* DISEÑO GENERAL */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F2F5F9;
+            color: #263648;
+            margin: 0;
+        }
+
+        /* BARRA DE NAVEGACIÓN */
+        .navbar-ut {
+            background-color: #003B71;
+            padding: 12px 20px;
+        }
+
+        .navbar-ut img {
+            max-height: 75px;
+            width: auto;
+        }
+
+        .navbar-ut .nav-link {
+            color: #FFFFFF !important;
+            font-size: 14px;
+            font-weight: 500;
+            margin-left: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-ut .nav-link:hover {
+            color: #D6E8FA !important;
+            transform: translateY(-2px);
+        }
+
+        /* MENÚ HAMBURGUESA */
+        .menu-hamburguesa {
+            border: none;
+            outline: none !important;
+            padding: 8px;
+            width: 45px;
+            height: 42px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .hamburguesa-linea {
+            width: 27px;
+            height: 3px;
+            background-color: #FFFFFF;
+            border-radius: 5px;
+            transition: all 0.35s ease;
+        }
+
+        .menu-hamburguesa[aria-expanded="true"] .hamburguesa-linea:nth-child(1) {
+            transform: rotate(45deg) translateY(9px);
+        }
+
+        .menu-hamburguesa[aria-expanded="true"] .hamburguesa-linea:nth-child(2) {
+            opacity: 0;
+        }
+
+        .menu-hamburguesa[aria-expanded="true"] .hamburguesa-linea:nth-child(3) {
+            transform: rotate(-45deg) translateY(-9px);
+        }
+
+        /* SECCIÓN PRINCIPAL */
+        .inicio-ut {
+            background-color: #FFFFFF;
+            border-radius: 15px;
+            padding: 45px;
+            margin-top: 35px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 20px rgba(0, 59, 113, 0.10);
+        }
+
+        .inicio-ut h1 {
+            color: #003B71;
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 1.4;
+            margin-bottom: 22px;
+        }
+
+        .inicio-ut p {
+            color: #64748B;
+            font-size: 15px;
+            line-height: 1.9;
+            margin-bottom: 25px;
+        }
+
+        /* BOTÓN PRINCIPAL */
+        .btn-ut {
+            background-color: #003B71;
+            border: 1px solid #003B71;
+            color: #FFFFFF;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .btn-ut:hover {
+            background-color: #00294F;
+            border-color: #00294F;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 59, 113, 0.20);
+        }
+
+        /* IMAGEN PRINCIPAL */
+        .imagen-inicio {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 59, 113, 0.12);
+        }
+
+        /* PIE DE PÁGINA */
+        .footer-ut {
+            background-color: #003B71;
+            padding: 20px 15px;
+            margin-top: 40px;
+            color: #FFFFFF;
+            text-align: center;
+        }
+
+        .footer-ut p {
+            font-size: 14px;
+            font-weight: 400;
+            margin: 0;
+        }
+
+        /* DISEÑO RESPONSIVO */
+        @media (max-width: 767px) {
+            .navbar-ut {
+                padding: 10px 15px;
+            }
+
+            .navbar-ut img {
+                max-height: 60px;
+            }
+
+            .inicio-ut {
+                padding: 25px 18px;
+                margin-top: 20px;
+            }
+
+            .inicio-ut h1 {
+                font-size: 25px;
+            }
+
+            .inicio-ut p {
+                font-size: 14px;
+            }
+
+            .imagen-inicio {
+                height: 250px;
+                margin-top: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <nav class="navbar navbar-expand-md navbar-dark px-3 mb-4 navbar-ut">
+            <div class="container-fluid">
+
+                <img src="LOGO UT.png" alt="Logo Universidad Tecnológica del Mayab" class="navbar-brand">
+
+                <button class="navbar-toggler menu-hamburguesa collapsed"
+                        type="button"
+                        data-toggle="collapse"
+                        data-target="#navbarNav"
+                        aria-controls="navbarNav"
+                        aria-expanded="false"
+                        aria-label="Abrir menú">
+
+                    <span class="hamburguesa-linea"></span>
+                    <span class="hamburguesa-linea"></span>
+                    <span class="hamburguesa-linea"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="Index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Cursos.html">Cursos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Contacto.php">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Alumnos.php">Alumnos</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container">
+
+        <section class="inicio-ut">
+
+            <h1>
+                Bienvenido a la Universidad Tecnológica del Mayab e impulsa tu futuro con la tecnología
+            </h1>
+
+            <p>
+                La Universidad Tecnológica del Mayab es una institución educativa comprometida con la excelencia académica y la formación integral de sus estudiantes. En la carrera de TI, se enfoca en el desarrollo de habilidades tecnológicas y profesionales que permitan a los graduados destacar en el mercado laboral.
+            </p>
+
+            <a href="Cursos.html" class="btn btn-ut">
+                Explora nuestros cursos
+            </a>
+
+            <img src="FUTURO_TECNOLOGICO.avif"
+                 alt="Futuro tecnológico"
+                 class="img-fluid imagen-inicio mt-4">
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer-ut">
+        <p>&copy; 2026 UT Mayab. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- ARCHIVOS JAVASCRIPT DE BOOTSTRAP -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
