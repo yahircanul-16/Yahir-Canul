@@ -268,7 +268,7 @@
         </button>
         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
             <ul class="navbar-nav">
-            <li class="nav-item"><a class="nav-link active" href="Index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
             <li class="nav-item"><a class="nav-link" href="Cursos.html">Cursos</a></li>
             <li class="nav-item"><a class="nav-link" href="Nosotros.html">Nosotros</a></li>
             <li class="nav-item"><a class="nav-link" href="Contacto.php">Contacto</a></li>
